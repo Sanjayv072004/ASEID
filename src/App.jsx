@@ -1162,7 +1162,7 @@ export default function App() {
                   <line x1="200" y1="200" x2="200" y2="360" stroke="#FFFFFF" strokeWidth="1"></line>
                   <line x1="200" y1="200" x2="50" y2="280" stroke="#FFFFFF" strokeWidth="1"></line>
                   <line x1="200" y1="200" x2="50" y2="120" stroke="#FFFFFF" strokeWidth="1"></line>
-                  <line x1="200" y1="200" x2="100" y2="200" stroke="#FFFFFF" strokeWidth="1"></line>
+                  <line x1="200" y1="200" x2="300" y2="200" stroke="#FFFFFF" strokeWidth="1"></line>
                 </svg>
                 
                 <div className="heard-center" style={{ background: '#03010A', border: '2px solid #FFFFFF', zIndex: 10 }}>
@@ -1176,7 +1176,7 @@ export default function App() {
                 <div className="heard-keyword-node node-4"><span className="heard-keyword-title" style={{ fontSize: '8px' }}>CERTIFY</span></div>
                 <div className="heard-keyword-node node-5"><span className="heard-keyword-title" style={{ fontSize: '8px' }}>AI UTILS</span></div>
                 <div className="heard-keyword-node node-6"><span className="heard-keyword-title" style={{ fontSize: '8px' }}>NETWORKS</span></div>
-                <div style={{ position: 'absolute', top: '50%', left: '10%', transform: 'translateY(-50%)', width: '64px', height: '64px', background: '#0D0B14', border: '1px solid var(--hairline)', borderRadius: '50%', display: 'flex', alignItems: 'center', justify: 'center' }}>
+                <div className="heard-keyword-node node-depth" style={{ position: 'absolute', top: '50%', right: '10%', transform: 'translateY(-50%)', width: '64px', height: '64px', background: '#0D0B14', border: '1px solid var(--hairline)', borderRadius: '50%', display: 'flex', alignItems: 'center', justify: 'center' }}>
                   <span className="heard-keyword-title" style={{ fontSize: '8px', color: '#FFFFFF' }}>DEPTH</span>
                 </div>
               </div>
@@ -1273,7 +1273,7 @@ export default function App() {
                 </button>
                 
                 {showFullConclusion && (
-                  <div className="accordion__content" style={{ padding: '24px 0 16px 0', borderTop: '1px solid var(--hairline)', marginTop: '8px' }}>
+                  <div className="accordion__content" style={{ maxHeight: 'none', overflow: 'visible', padding: '24px 0 16px 0', borderTop: '1px solid var(--hairline)', marginTop: '8px' }}>
                     <div className="accordion__body" style={{ fontSize: '15px', color: 'var(--ink-2)', lineHeight: 1.75 }}>
                       <p>
                         Overall, we found the interviewee, Mr. Mohammed Farhan, to be quite an honest and straightforward person, who provided useful insights into various aspects of the IT field, based on his own experience as a software developer. Coming from an entry-level position as an SDE, Mr. Farhan was able to grow in the field and eventually lead the team of developers who built frontend applications for cross-platform healthcare software used by hundreds of professionals every day. In his responses, we were able to identify three main themes, which stood out as particularly noteworthy. Firstly, the interviewee stated that it is essential to pursue certifications and projects that showcase real skills versus paper ones, to avoid looking unprepared or underqualified for the future position. Secondly, Mr. Farhan reiterated the importance of understanding artificial intelligence as something that can be incorporated into one’s skillset to complement one’s skills versus an existential threat to one’s profession. Finally, while technical expertise is important, the interviewee highlighted the significance of maintaining a strong network of contacts in the field, as well as cultivating one’s image as an expert with years of relevant experience.

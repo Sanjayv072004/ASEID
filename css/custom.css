@@ -967,6 +967,10 @@
     height: 26px !important;
     font-size: 8px !important;
   }
+  .node-depth {
+    width: 26px !important;
+    height: 26px !important;
+  }
 
   /* Footer alignment fixes for mobile */
   footer .footer-row {
@@ -982,4 +986,18 @@
     width: 100% !important;
   }
 }
+
+/* ── Node Hover Transition Fixes (Prevent Jumping) ── */
+.node-1:hover,
+.node-1.active {
+  transform: translateX(-50%) scale(1.08) !important;
+}
+.node-4:hover,
+.node-4.active {
+  transform: translateX(-50%) scale(1.08) !important;
+}
+.node-depth:hover {
+  transform: translateY(-50%) scale(1.08) !important;
+}
+
 
