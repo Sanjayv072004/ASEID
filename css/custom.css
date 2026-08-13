@@ -877,3 +877,109 @@
     gap: 40px;
   }
 }
+
+/* ── Mobile Layout Fixes ── */
+@media (max-width: 768px) {
+  /* Hero top padding adjustment to prevent overlay under fixed nav */
+  .cover-hero {
+    padding-top: 160px !important;
+  }
+
+  /* Hero title adjustment for mobile so it doesn't overflow */
+  .cover-hero h1 {
+    font-size: 36px !important;
+    line-height: 1.2 !important;
+  }
+  
+  /* Meta strip layout mapping */
+  .meta-strip .wrap {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 20px !important;
+    text-align: center;
+  }
+  
+  /* Hide the vertical separators inside the meta strip on mobile */
+  .meta-strip .wrap > div[style*="width: 1px"] {
+    display: none !important;
+  }
+  
+  /* Classroom-to-Reflection purpose flow layout */
+  .purpose-flow-container {
+    flex-direction: column !important;
+    gap: 16px !important;
+    text-align: center !important;
+  }
+  .purpose-flow-arrow {
+    transform: rotate(90deg) !important;
+    margin: 8px 0 !important;
+  }
+
+  /* Team grid columns */
+  .team-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+
+  /* Subject Profile Grid */
+  .subject-profile-grid {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+  
+  /* Observation Row stack */
+  .observation-row-custom {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+    text-align: center;
+  }
+  .observation-row-custom > div:first-child {
+    display: flex;
+    flex-direction: column;
+    align-items: center !important;
+  }
+  .observation-row-custom div > div {
+    text-align: left;
+    width: 100%;
+  }
+
+  /* Adjust SVG Concept Map sizes for mobile */
+  .heard-network {
+    width: 290px !important;
+    height: 290px !important;
+  }
+  .heard-lines-overlay {
+    width: 100% !important;
+    height: 100% !important;
+  }
+  .heard-center {
+    width: 76px !important;
+    height: 76px !important;
+  }
+  .heard-center-title {
+    font-size: 7px !important;
+  }
+  .heard-center-val {
+    font-size: 9px !important;
+  }
+  .heard-keyword-node {
+    width: 26px !important;
+    height: 26px !important;
+    font-size: 8px !important;
+  }
+
+  /* Footer alignment fixes for mobile */
+  footer .footer-row {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 24px !important;
+    text-align: center !important;
+  }
+  footer .footer-links {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 12px !important;
+    width: 100% !important;
+  }
+}
+

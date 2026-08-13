@@ -170,6 +170,7 @@ const studentsData = [
     reg: "253MCA04",
     role: "WEB DEVELOPMENT & QUESTIONNAIRE",
     image: "/shiva.jpg",
+    linkedin: "https://www.linkedin.com/in/shiva-shankar-s1317?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     observation: "Certifications should be pursued for actual learning, one domain should be explored deeply, projects should be working and deployable, networking matters, and whatever we do should create genuine learning.",
     reflection: "We had a wonderful experience interviewing Mr. MD Farhan because it was an opportunity to understand how an actual software engineer works. We asked him multiple questions about certifications, projects, LinkedIn, and his overall experience.The one key takeaway that I learned is to make sure you do certifications not just for doing them, but actually to learn something from them. He also told us to pick one domain and work on it, and make sure you give your absolute best in that so that you are competing with that particular group of people, rather than putting your head in every place. He also emphasized building projects around the core technology that you are really good at and making sure you do working projects, not just projects. They should be deployed and available on GitHub. Another important takeaway was to network well in college and meet more people. Overall, the experience taught me to make sure that whatever I do, I should actually have learnings and takeaways from it for myself."
   },
@@ -179,6 +180,7 @@ const studentsData = [
     reg: "253MCA51",
     role: "VIDEO & MEDIA",
     image: "/sanjay.jpg",
+    linkedin: "https://www.linkedin.com/in/sanjay-v-8704102b3/",
     observation: "The interview gave him a clearer understanding of how industry works, the importance of meaningful certifications, practical technologies, Agile environments, and preparing for interviews.",
     reflection: "At first, he introduced himself and shared how the work is carried out in his company. He also spoke about his education and the problems he faced initially because he did not understand much in the beginning. Later, he understood what really happens when we focus on technology and related areas. He also explained that doing certifications randomly, just for the sake of having certifications and not for improving our skills, can affect our career later. He suggested doing certifications based on our own interests and with full interest. Then, he shared the tech stacks he used in his projects, such as React, JavaScript, and others. He explained that these are good tech stacks to use. They are neither low-end nor high-end, but they are good and suitable for projects. He also shared how Agile works in their company. Then, he gave some tips for attending interviews and answering interview questions. Overall, the experience was good. Not that great, but good."
   },
@@ -188,6 +190,7 @@ const studentsData = [
     reg: "253MCA48",
     role: "WEB DEVELOPMENT & SUBMISSION",
     image: "/visvajit.jpg",
+    linkedin: "https://in.linkedin.com/in/d-v-visvajit-chandran",
     observation: "The industry demands adaptability, continuous learning, meaningful projects, practical use of AI as an assistant, and genuine professional connections.",
     reflection: "Reflecting on this interview, the biggest theme that remained with me was just how much this industry demands adaptability. The tech world moves so fast, and as Farhan sir pointed out, you can’t just stick to one thing forever you have to constantly evolve, whether that's going deeper into your main stack like React or branching out into cloud tools like AWS. What really impacted me was his take on projects and certifications. It’s not about just cramming for a badge to show off on a resume or leaving a cool idea as a half-done theoretical project. You actually have to build projects that works end-to-end, ideally something you'd use yourself, because that’s where the real learning happens. Plus, hearing him talk about AI was a relief. instead of worrying about tech taking over, it made me realize we just need to learn how to learn it as a daily assistant to level up our work. Combine that with keeping an active LinkedIn profile and putting yourself out early and it’s clear that growing in tech is just as much about continuous learning and genuine connections."
   },
@@ -197,6 +200,7 @@ const studentsData = [
     reg: "253MCA03",
     role: "RESOURCE COORDINATION",
     image: "/gopinath.jpg",
+    linkedin: "https://www.linkedin.com/in/gopinath-g-4aba28378?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     observation: "A project should go beyond being half-finished or theoretical. It should actually work, become usable, and demonstrate what it means for a project to be truly finished.",
     reflection: "As a part of Agile Software Engineering subject, I got an opportunity to meet and interact with industry person. It was actually a great experience while he was sharing his software industry experience and the projects that he was part of. I got to know to how software industry works and what are the relevant skills that are required to get into IT. Moreover he spoke lot about web technologies and frameworks that he learnt and had been using in his projects. He also insisted us to do lot of industry related certifications and also stressed the importance on real world projects and how it helps with getting into IT. Another thing is, We asked about how AI is useful and helping the developers in writing the code, debugging, rapid development. He said they make use of AI in order to minimise the time and to learn any new things that are required for project, he also stated that 'Adaptability becomes easier with the help of AI'. This interactive session helped me to know more about how the software industry works and prepare for better industry."
   }
@@ -282,7 +286,7 @@ export default function App() {
       </nav>
 
       {/* Mobile navigation overlay */}
-      <nav id="nav-mobile" className={mobileMenuOpen ? 'active' : ''} style={{ background: '#03010A' }} aria-label="Mobile Navigation">
+      <nav id="nav-mobile" className={mobileMenuOpen ? 'open' : ''} style={{ background: '#03010A' }} aria-label="Mobile Navigation">
         {tabs.map((tab) => (
           <a
             key={tab.id}
@@ -440,22 +444,22 @@ export default function App() {
                 This project was conducted as a CIA activity in Agile Software Engineering and involved documenting an interview with an industry software engineer.
               </p>
 
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: '#0D0B14', border: '1px solid var(--hairline)', padding: '24px', borderRadius: '6px' }}>
+              <div className="purpose-flow-container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: '#0D0B14', border: '1px solid var(--hairline)', padding: '24px', borderRadius: '6px' }}>
                 <div style={{ textAlign: 'center', flex: 1 }}>
                   <div style={{ fontSize: '10px', fontFamily: 'var(--font-mono)', color: 'var(--ink-3)' }}>01</div>
                   <strong style={{ fontSize: '14px', color: '#FFFFFF', display: 'block', marginTop: '4px' }}>CLASSROOM</strong>
                 </div>
-                <div style={{ color: 'var(--ink-3)' }}>→</div>
+                <div className="purpose-flow-arrow" style={{ color: 'var(--ink-3)' }}>→</div>
                 <div style={{ textAlign: 'center', flex: 1 }}>
                   <div style={{ fontSize: '10px', fontFamily: 'var(--font-mono)', color: 'var(--ink-3)' }}>02</div>
                   <strong style={{ fontSize: '14px', color: '#FFFFFF', display: 'block', marginTop: '4px' }}>INDUSTRY</strong>
                 </div>
-                <div style={{ color: 'var(--ink-3)' }}>→</div>
+                <div className="purpose-flow-arrow" style={{ color: 'var(--ink-3)' }}>→</div>
                 <div style={{ textAlign: 'center', flex: 1 }}>
                   <div style={{ fontSize: '10px', fontFamily: 'var(--font-mono)', color: 'var(--ink-3)' }}>03</div>
                   <strong style={{ fontSize: '14px', color: '#FFFFFF', display: 'block', marginTop: '4px' }}>CONVERSATION</strong>
                 </div>
-                <div style={{ color: 'var(--ink-3)' }}>→</div>
+                <div className="purpose-flow-arrow" style={{ color: 'var(--ink-3)' }}>→</div>
                 <div style={{ textAlign: 'center', flex: 1 }}>
                   <div style={{ fontSize: '10px', fontFamily: 'var(--font-mono)', color: 'var(--ink-3)' }}>04</div>
                   <strong style={{ fontSize: '14px', color: '#FFFFFF', display: 'block', marginTop: '4px' }}>REFLECTION</strong>
@@ -511,7 +515,20 @@ export default function App() {
                         </div>
                         <div>
                           <strong style={{ display: 'block', color: 'var(--ink-3)', fontSize: '9px', fontFamily: 'var(--font-mono)' }}>LINKEDIN</strong>
-                          <span style={{ color: 'var(--ink-3)' }}>[Link Pending Verification]</span>
+                          {student.linkedin ? (
+                            <a 
+                              href={student.linkedin} 
+                              target="_blank" 
+                              rel="noopener noreferrer" 
+                              style={{ color: '#FFFFFF', textDecoration: 'none', borderBottom: '1px solid rgba(255, 255, 255, 0.2)', transition: 'border-color 0.2s' }}
+                              onMouseOver={(e) => e.target.style.borderColor = '#FFFFFF'}
+                              onMouseOut={(e) => e.target.style.borderColor = 'rgba(255, 255, 255, 0.2)'}
+                            >
+                              Connect ↗
+                            </a>
+                          ) : (
+                            <span style={{ color: 'var(--ink-3)' }}>[Link Pending Verification]</span>
+                          )}
                         </div>
                       </div>
                     </div>
@@ -532,6 +549,7 @@ export default function App() {
                   {studentsData.map((student, index) => (
                     <div 
                       key={student.id} 
+                      className="observation-row-custom"
                       style={{ 
                         display: 'grid', 
                         gridTemplateColumns: '80px 1fr', 
@@ -627,25 +645,25 @@ export default function App() {
                   </div>
 
                   {/* Gopinath */}
-                  <div style={{ position: 'absolute', top: '80px', left: '60px', transform: 'translate(-50%, -50%)', background: '#0D0B14', border: '1px solid var(--hairline)', padding: '8px 12px', borderRadius: '4px', textAlign: 'center', zIndex: 5 }}>
+                  <div style={{ position: 'absolute', top: '20%', left: '15%', transform: 'translate(-50%, -50%)', background: '#0D0B14', border: '1px solid var(--hairline)', padding: '8px 12px', borderRadius: '4px', textAlign: 'center', zIndex: 5, width: 'max-content' }}>
                     <strong style={{ fontSize: '11px', color: '#FFFFFF', display: 'block' }}>Gopinath G</strong>
                     <span style={{ fontSize: '8px', color: 'var(--ink-3)', textTransform: 'uppercase' }}>Resource Coordination</span>
                   </div>
 
                   {/* Sanjay */}
-                  <div style={{ position: 'absolute', top: '80px', left: '340px', transform: 'translate(-50%, -50%)', background: '#0D0B14', border: '1px solid var(--hairline)', padding: '8px 12px', borderRadius: '4px', textAlign: 'center', zIndex: 5 }}>
+                  <div style={{ position: 'absolute', top: '20%', left: '85%', transform: 'translate(-50%, -50%)', background: '#0D0B14', border: '1px solid var(--hairline)', padding: '8px 12px', borderRadius: '4px', textAlign: 'center', zIndex: 5, width: 'max-content' }}>
                     <strong style={{ fontSize: '11px', color: '#FFFFFF', display: 'block' }}>Sanjay V</strong>
                     <span style={{ fontSize: '8px', color: 'var(--ink-3)', textTransform: 'uppercase' }}>Video &amp; Media</span>
                   </div>
 
                   {/* Shiva */}
-                  <div style={{ position: 'absolute', top: '320px', left: '60px', transform: 'translate(-50%, -50%)', background: '#0D0B14', border: '1px solid var(--hairline)', padding: '8px 12px', borderRadius: '4px', textAlign: 'center', zIndex: 5 }}>
+                  <div style={{ position: 'absolute', top: '80%', left: '15%', transform: 'translate(-50%, -50%)', background: '#0D0B14', border: '1px solid var(--hairline)', padding: '8px 12px', borderRadius: '4px', textAlign: 'center', zIndex: 5, width: 'max-content' }}>
                     <strong style={{ fontSize: '11px', color: '#FFFFFF', display: 'block' }}>Shiva Shankar S</strong>
                     <span style={{ fontSize: '8px', color: 'var(--ink-3)', textTransform: 'uppercase' }}>Web &amp; Questionnaire</span>
                   </div>
 
                   {/* Visvajit */}
-                  <div style={{ position: 'absolute', top: '320px', left: '340px', transform: 'translate(-50%, -50%)', background: '#0D0B14', border: '1px solid var(--hairline)', padding: '8px 12px', borderRadius: '4px', textAlign: 'center', zIndex: 5 }}>
+                  <div style={{ position: 'absolute', top: '80%', left: '85%', transform: 'translate(-50%, -50%)', background: '#0D0B14', border: '1px solid var(--hairline)', padding: '8px 12px', borderRadius: '4px', textAlign: 'center', zIndex: 5, width: 'max-content' }}>
                     <strong style={{ fontSize: '11px', color: '#FFFFFF', display: 'block' }}>D V Visvajit C</strong>
                     <span style={{ fontSize: '8px', color: 'var(--ink-3)', textTransform: 'uppercase' }}>Web &amp; Submission</span>
                   </div>
