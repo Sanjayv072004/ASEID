@@ -597,19 +597,18 @@ export default function App() {
                 </p>
 
                 <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-                  <div className="media-placeholder" style={{ background: '#0D0B14', border: '1px dashed var(--hairline-2)', borderRadius: '8px', padding: '64px 32px', textAlign: 'center', boxShadow: '0 4px 30px rgba(255, 255, 255, 0.02)' }}>
-                    <svg className="media-placeholder-icon" viewBox="0 0 24 24" style={{ stroke: 'var(--ink-3)', width: '48px', height: '48px', margin: '0 auto 16px auto', display: 'block' }}>
-                      <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                      <circle cx="8.5" cy="8.5" r="1.5"></circle>
-                      <polyline points="21 15 16 10 5 21"></polyline>
-                    </svg>
-                    <h4 style={{ fontSize: '18px', color: '#FFFFFF', fontWeight: '600', marginBottom: '8px' }}>Group Photograph Placeholder</h4>
-                    <p style={{ fontSize: '13px', color: 'var(--ink-3)', maxWidth: '400px', margin: '0 auto 16px auto', lineHeight: 1.4 }}>
-                      Reserved frame for the final project photograph containing Shiva Shankar S, Sanjay V, D V Visvajit Chandran, and Gopinath G.
-                    </p>
-                    <span style={{ fontSize: '12px', fontFamily: 'var(--font-mono)', color: '#FFFFFF', fontWeight: '600' }}>
-                      Shiva Shankar S · Sanjay V · D V Visvajit Chandran · Gopinath G
-                    </span>
+                  <div style={{ background: '#0D0B14', border: '1px solid var(--hairline)', borderRadius: '8px', padding: '16px', boxShadow: '0 4px 30px rgba(255, 255, 255, 0.02)' }}>
+                    <div style={{ width: '100%', borderRadius: '4px', overflow: 'hidden' }}>
+                      <img src="/group.jpg" alt="The team with Mohammed Farhan" style={{ width: '100%', height: 'auto', display: 'block' }} />
+                    </div>
+                    <div style={{ marginTop: '16px', textAlign: 'center' }}>
+                      <span style={{ fontSize: '13px', color: 'var(--ink-2)', display: 'block', lineHeight: 1.4 }}>
+                        The team with Mr. Mohammed Farhan during the interview documentation.
+                      </span>
+                      <strong style={{ fontSize: '12px', fontFamily: 'var(--font-mono)', color: '#FFFFFF', display: 'block', marginTop: '8px', letterSpacing: '0.05em' }}>
+                        Shiva Shankar S · Sanjay V · D V Visvajit Chandran · Gopinath G
+                      </strong>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -803,9 +802,8 @@ export default function App() {
               <div>
                 {/* Large Editorial Portrait Area */}
                 <div style={{ background: '#0D0B14', border: '1px solid var(--hairline)', borderRadius: '8px', padding: '16px', marginBottom: '40px', boxShadow: '0 4px 30px rgba(255, 255, 255, 0.02)' }}>
-                  <div style={{ background: '#03010A', width: '100%', height: '400px', borderRadius: '4px', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', color: 'var(--ink-3)' }}>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" style={{ width: '48px', height: '48px', opacity: 0.4 }}><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-                    <span style={{ fontSize: '11px', fontFamily: 'var(--font-mono)', marginTop: '16px' }}>Editorial Portrait placeholder</span>
+                  <div style={{ background: '#03010A', width: '100%', height: '400px', borderRadius: '4px', display: 'flex', overflow: 'hidden', alignItems: 'center', justifyContent: 'center' }}>
+                    <img src="/farhan.jpg" alt="Mohammed Farhan" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
                   </div>
                   <div style={{ marginTop: '16px', textAlign: 'center' }}>
                     <strong style={{ fontSize: '16px', color: '#FFFFFF', display: 'block' }}>Mohammed Farhan</strong>
