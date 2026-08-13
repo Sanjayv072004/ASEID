@@ -246,7 +246,7 @@ export default function App() {
             className="nav-wordmark" 
             style={{ color: '#FFFFFF', fontWeight: '800', letterSpacing: '-0.01em' }}
           >
-            Freedom Fighters
+            Team Freedom Fighters
           </a>
           
           <ul className="nav-links" role="list">
