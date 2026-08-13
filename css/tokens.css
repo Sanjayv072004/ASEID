@@ -1,0 +1,103 @@
+/* ============================================================
+   TOKENS — Agile Software Engineering Interview Dossier Theme
+   ============================================================ */
+
+:root {
+  /* ── Color Palette — Strict Dark Monochrome (Reference-based) ── */
+  --canvas:         #03010A;   /* Near-black / deep charcoal */
+  --surface:        #0D0B14;   /* Slightly lighter charcoal card surface */
+  --surface-hover:  rgba(255, 255, 255, 0.05); /* Soft white-grey hover tint */
+  --surface-2:      #12101F;   
+  
+  /* Dark / Midnight Theme Variables (aligned to strict dark monochrome) */
+  --canvas-dark:    #03010A;   
+  --surface-dark:   #0D0B14;   
+  --hairline-dark:  #1E1E28;   /* Very subtle dark-grey / charcoal */
+  --ink-dark-bg:    #A1A1B2;   /* Soft grey text */
+  
+  /* Text / Ink Colors */
+  --ink:            #FFFFFF;   /* Pure white primary text */
+  --ink-2:          #A1A1B2;   /* Soft grey secondary text */
+  --ink-3:          #757585;   /* Muted caption grey */
+  
+  /* Borders and Hairlines */
+  --hairline:       #1E1E28;   /* Very subtle dark-grey / charcoal */
+  --hairline-2:     #2E2E38;   
+  
+  /* Accent Colors (Enforced White/Grey) */
+  --brass:          #FFFFFF;   
+  --brass-hover:    #F5F5FA;   
+  --brass-dim:      rgba(255, 255, 255, 0.1); 
+  
+  --cyan:           #FFFFFF;   
+  --cyan-hover:     #F5F5FA;   
+  --cyan-dim:       rgba(255, 255, 255, 0.1); 
+
+  --glow:           #FFFFFF;   /* White luminous glow */
+
+  /* ── Typography Scale ── */
+  --size-display:   64px;      
+  --size-h2:        44px;      
+  --size-h3:        30px;      
+  --size-h4:        20px;      
+  --size-lead:      18px;      
+  --size-body:      16px;      
+  --size-small:     14px;      
+  --size-source:    12px;      
+  --size-mono-stat: 52px;      
+  --size-eyebrow:   10px;      
+
+  /* ── Letter Spacing ── */
+  --ls-display:  -0.035em;
+  --ls-heading:  -0.03em;
+  --ls-sub:      -0.02em;
+  --ls-eyebrow:   0.14em;
+  --ls-body:     -0.01em;
+  --ls-nav:       0.04em;
+  --ls-mono:      0.01em;
+
+  /* ── Line Heights ── */
+  --lh-display: 1.05;
+  --lh-heading: 1.10;
+  --lh-sub:     1.20;
+  --lh-body:    1.70;
+  --lh-lead:    1.60;
+  --lh-mono:    1.40;
+
+  /* ── Font Families ── */
+  --font-sans:  'Geist', -apple-system, sans-serif;
+  --font-body:  'Inter', -apple-system, sans-serif;
+  --font-mono:  'JetBrains Mono', monospace;
+
+  /* ── Spacing ── */
+  --sp-1:    8px;
+  --sp-2:   16px;
+  --sp-3:   24px;
+  --sp-4:   32px;
+  --sp-5:   48px;
+  --sp-6:   64px;
+  --sp-7:   80px;
+  --sp-8:   96px;
+  --sp-9:  120px;   
+  --sp-10: 150px;
+  --sp-12: 120px;
+  --sp-7m:  72px;
+
+  /* ── Layout ── */
+  --max-width:    1200px;
+  --wrap-pad:      56px;   
+  --text-measure:  64ch;
+  --nav-height:    64px;
+
+  /* ── Radii ── */
+  --radius-card:   8px;    
+  --radius-btn:    24px;   /* Highly rounded buttons */
+  --radius-thumb:  4px;
+
+  /* ── Motion ── */
+  --ease-out:     cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:  cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-xs:  140ms;
+  --duration-sm:  240ms;
+  --duration-md:  350ms;
+}

@@ -1,0 +1,285 @@
+/* ============================================================
+   LAYOUT — Grid, sections, nav, footer, responsive
+   ============================================================ */
+
+/* ── Reset ── */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font: 400 var(--size-body)/var(--lh-body) var(--font-body);
+  letter-spacing: var(--ls-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+ul[role="list"] { list-style: none; }
+
+/* ── Container ── */
+.wrap {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--wrap-pad);
+}
+
+/* ── Section Padding ── */
+section {
+  padding: var(--sp-6) 0;
+  border-bottom: 1px solid var(--hairline);
+  position: relative;
+}
+section[id], header[id] {
+  scroll-margin-top: calc(var(--nav-height) + 32px);
+}
+section:last-of-type {
+  border-bottom: none;
+}
+
+/* ── Heading defaults ── */
+h1, h2, h3, h4 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  line-height: var(--lh-heading);
+  letter-spacing: var(--ls-heading);
+}
+h1 { font-weight: 700; letter-spacing: var(--ls-display); }
+
+/* ── Navigation ── */
+nav#nav {
+  position: fixed;
+  top: 20px; left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  height: 54px;
+  width: 90%;
+  max-width: 760px;
+  background: rgba(13, 11, 20, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--hairline);
+  border-radius: 27px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5);
+  transition: all var(--duration-md) var(--ease-out);
+}
+nav#nav .wrap {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+/* Nav wordmark */
+.nav-wordmark {
+  font: 500 14px/1 var(--font-sans);
+  color: var(--ink);
+  letter-spacing: 0.01em;
+  transition: color var(--duration-xs);
+  white-space: nowrap;
+}
+.nav-wordmark:hover { color: var(--ink); }
+
+/* Nav links list */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+}
+@media (max-width: 1200px) {
+  .nav-links {
+    gap: 12px;
+  }
+}
+
+.nav-links a.nav-plain {
+  font: 400 var(--size-small)/1 var(--font-mono);
+  color: var(--ink-2);
+  letter-spacing: var(--ls-nav);
+  transition: color var(--duration-xs);
+  white-space: nowrap;
+}
+.nav-links a.nav-plain:hover,
+.nav-links a.nav-plain.active {
+  color: var(--brass);
+}
+
+/* Reading progress — 2px brass, under nav */
+#reading-progress {
+  position: fixed;
+  top: var(--nav-height);
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: var(--brass);
+  z-index: 99;
+  transition: width 0.08s linear;
+}
+
+/* Mobile toggle */
+#nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  color: var(--ink);
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+}
+#nav-toggle span {
+  display: block;
+  width: 18px;
+  height: 1px;
+  background: var(--ink);
+  transition: transform var(--duration-sm), opacity var(--duration-sm);
+}
+
+/* Mobile overlay menu */
+#nav-mobile {
+  display: none;
+  position: fixed;
+  inset: 0;
+  top: var(--nav-height);
+  background: rgba(250, 248, 245, 0.97);
+  backdrop-filter: blur(16px);
+  z-index: 99;
+  flex-direction: column;
+  padding: 40px var(--wrap-pad);
+  gap: 24px;
+  border-top: 1px solid var(--hairline);
+}
+#nav-mobile.open { display: flex; }
+#nav-mobile a {
+  font: 600 24px/1 var(--font-sans);
+  color: var(--ink);
+  letter-spacing: var(--ls-display);
+}
+
+/* Page top offset for fixed nav */
+.page-top {
+  padding-top: var(--nav-height);
+}
+
+/* Section rule */
+hr.section-rule {
+  border: none;
+  border-top: 1px solid var(--hairline);
+}
+
+/* ── Footer ── */
+footer {
+  border-top: 1px solid var(--hairline);
+  padding: 48px 0 40px;
+  background: var(--canvas);
+}
+footer .wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.footer-wordmark {
+  font: 500 14px/1 var(--font-sans);
+  color: var(--ink);
+  letter-spacing: 0.01em;
+}
+.footer-links {
+  display: flex;
+  gap: 28px;
+}
+.footer-links a {
+  font: 400 var(--size-small)/1 var(--font-body);
+  color: var(--ink-3);
+  transition: color var(--duration-xs);
+  letter-spacing: var(--ls-nav);
+}
+.footer-links a:hover { color: var(--ink-2); }
+
+/* Case study / doc grid: sidebar + content */
+.dossier-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 56px;
+  align-items: start;
+}
+.dossier-sidebar {
+  position: sticky;
+  top: calc(var(--nav-height) + 40px);
+  max-height: calc(100vh - var(--nav-height) - 60px);
+  overflow-y: auto;
+  padding-right: 16px;
+  border-right: 1px solid var(--hairline);
+}
+.dossier-content {
+  min-width: 0;
+}
+
+/* ── Reveal animation ── */
+.reveal,
+.reveal-group > * {
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+/* Default rise */
+.reveal,
+.reveal-group > * {
+  transform: translateY(12px);
+  transition:
+    opacity  var(--duration-lg) var(--ease-out),
+    transform var(--duration-lg) var(--ease-out);
+}
+.reveal.in,
+.reveal-group > *.in {
+  opacity: 1;
+  transform: none;
+}
+
+.reveal-fade {
+  transform: none !important;
+  transition: opacity var(--duration-lg) var(--ease-out) !important;
+}
+
+.reveal-slide-up {
+  transform: translateY(24px) !important;
+}
+
+.reveal-scale {
+  transform: scale(0.97) !important;
+  transition: opacity var(--duration-lg) var(--ease-out), transform var(--duration-lg) var(--ease-out) !important;
+}
+.reveal-scale.in {
+  transform: scale(1) !important;
+}
+
+.reveal-group { opacity: 1; transform: none; }
+
+@media (max-width: 1100px) {
+  #nav-toggle { display: flex; }
+  .nav-links { display: none; }
+}
+
+@media (max-width: 900px) {
+  .dossier-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .dossier-sidebar {
+    display: none; /* Hide sidebar on mobile, top nav does the work */
+  }
+}
+
+@media (max-width: 810px) {
+  section { padding: 48px 0; }
+}
